@@ -3,8 +3,8 @@
     "Author": "The PlayerSync Team",
     "Name": "PlayerSync (VierAI-fied)",
     "InternalName": "MareSempiterne",
-    "AssemblyVersion": "1.15.6.301",
-    "TestingAssemblyVersion": "1.15.6.301",
+    "AssemblyVersion": "1.15.6.302",
+    "TestingAssemblyVersion": "1.15.6.302",
     "Punchline": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!! Let others see you as you see yourself. Unofficial VierAI-fied build (AI generated code).",
     "Description": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!!\n\nThis plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.\n\nPlayerSync by the PlayerSync Team - VierAI-fied\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\n\nAdded:\n- Noises window: see and mute who is playing modded sounds\n- Download priority tiers (friends and direct pairs first)\n- Texture size cap for tiny models (off by default)\n- Syncshell count of members only reachable through that shell\n- Faster pair loading spread across frames\n\nFixed:\n- Half-loaded players (Customize+ and Heels)\n- Music and sound not returning after unmute\n- Endless retry loop after Penumbra restarts\n- Wine/macOS file reads\n- Server file hash and path validation",
     "RepoUrl": "https://github.com/VierAI/MareSynchronosClient",
@@ -14,13 +14,13 @@
     "Tags": [
       "customization"
     ],
-    "Changelog": "1.15.6.301 (stable and testing). New since 1.15.6.001. Based on official PlayerSync 1.15.6.3.\n\nNot yet tested in game: the changes since 1.15.6.001 have been built and reviewed so far. Please report problems.\n\nPSync (VierAI) features:\n- Noises: hide by sound channel, a filter, and automatic mute/unmute; blacklist and whitelist shown as list boxes\n- Blacklisted sounds are blocked by default and stripped when a pair's data is applied; whitelisted sounds still play from players you muted\n- A manual unmute from any window overrides the blacklist for that player until the plugin reloads\n- Downloads are sorted by priority, with separate transfer and pair-loading slots per priority tier\n- Automatic fix for missing body parts, only for parts that failed to load\n- New downloads are compressed later instead of right away\n- Blocked files expire after 7 days, and each one can be unblocked on its own\n\nPSync (VierAI) fixes:\n- Pairs are re-applied after a reconnect instead of staying vanilla\n- The Noises filter is thread-safe; filter edit fixes\n- Auto-mute is lifted correctly, and the game-data sound channel is checked\n- Softer name glow outline; pair request button alignment\n\nOfficial PlayerSync changes (the PlayerSync team's work): includes the official 1.15.6.2 and 1.15.6.3 releases.\n\nForked from the official PlayerSync (https://github.com/PlayerSync/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\nYOU MUST UNINSTALL THE OFFICIAL RELEASE FIRST.",
-    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.301/PlayerSync-VierAI-fied-1.15.6.301.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.301/PlayerSync-VierAI-fied-1.15.6.301.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.301/PlayerSync-VierAI-fied-1.15.6.301.zip",
+    "Changelog": "1.15.6.302 (stable and testing). New since 1.15.6.301. Based on official PlayerSync 1.15.6.3.\n\nNot yet tested in game: the changes since 1.15.6.301 have been built and reviewed so far. Please report problems.\n\nPSync (VierAI) features:\n- All VierAI settings are now on one VierAI page in Settings (tabs: Noises, Animations, Downloads, Pairs & Files, Texture Cap, Memory, Diagnostics). Each tab says where its settings used to be; saved settings carry over.\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\nYOU MUST UNINSTALL THE OFFICIAL RELEASE FIRST.",
+    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795258166
+    "LastUpdate": 1795924678
   },
   {
     "Author": "Risa and Contributors",
