@@ -53,7 +53,7 @@
     "Author": "NightmareXIV",
     "Name": "XIV Instant Messenger (VierAI-fied)",
     "InternalName": "MessengerVierAIfied",
-    "AssemblyVersion": "1.5.0.2138",
+    "AssemblyVersion": "1.5.0.2139",
     "Description": "Features:\n- Opes a direct message window when you message someone or they message you\n- Each window contains your DM chat with certain person\n- Open and cycle through recent chats with a hotkey\n- Execute emote commands on a player from their DM window without needing to manually target them\n- Automatically record your chat log in an easy to read text file\n- Fully customizable styles\n\nXIV Instant Messenger by NightmareXIV - VierAI-fied\n\nForked from the official XIV Instant Messenger (https://github.com/NightmareXIV/XIVInstantMessenger).\n\nAI generated code: unofficial build, not supported by the original authors. Do not report issues from this build upstream.\n\nAdded:\n- Spell checker with hover suggestions\n- Tab completion for commands and emotes\n- Up/Down message history (shared with Chat 2)\n- Installer main window button opens settings\n- Imports the official XIM settings\n\nFixed:\n- More responsive typing (no delayed or dropped keys)\n- Enter ignored when typing fast\n- Vertical tabs: input focus on tab click\n- Vertical tabs: close button also selected the tab\n- Up/Down across wrapped lines\n- Safe saving of the shared input history",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/VierAI/XIVInstantMessenger",
@@ -64,12 +64,12 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/VierAI/XIVInstantMessenger/vierai/vierai/icon.png",
     "Punchline": "A direct message manager made in fashion of WoW Instant Messenger. Unofficial VierAI-fied fork (AI generated code).",
-    "Changelog": "1.5.0.2138: The chat window fades back in faster when you hover over or focus it; the slow fade-out when the mouse leaves is unchanged. 1.5.0.2137: Selected and unread tabs in the vertical tab list now fade with the window when it is unfocused. AI generated code",
+    "Changelog": "A new VierAI tab is first in the settings window and gathers the settings added by this fork. AI generated code",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2138-vierai/XIM-VierAI-fied-1.5.0.2138.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2138-vierai/XIM-VierAI-fied-1.5.0.2138.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2138-vierai/XIM-VierAI-fied-1.5.0.2138.zip",
-    "LastUpdate": 1796357285
+    "DownloadLinkInstall": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2139-vierai/XIM-VierAI-fied-1.5.0.2139.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2139-vierai/XIM-VierAI-fied-1.5.0.2139.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/XIVInstantMessenger/releases/download/v1.5.0.2139-vierai/XIM-VierAI-fied-1.5.0.2139.zip",
+    "LastUpdate": 1796409414
   },
   {
     "Author": "Infi, Anna",
