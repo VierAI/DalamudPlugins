@@ -3,8 +3,8 @@
     "Author": "The PlayerSync Team",
     "Name": "PlayerSync (VierAI-fied)",
     "InternalName": "MareSempiterne",
-    "AssemblyVersion": "1.15.6.412",
-    "TestingAssemblyVersion": "1.15.6.412",
+    "AssemblyVersion": "1.15.6.420",
+    "TestingAssemblyVersion": "1.15.6.420",
     "Punchline": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!! Let others see you as you see yourself. Unofficial VierAI-fied build (AI generated code).",
     "Description": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!!\n\nThis plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.\n\nPlayerSync by the PlayerSync Team - VierAI-fied\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\n\nAdded:\n- Noises window: see and mute who is playing modded sounds\n- Download priority tiers (friends and direct pairs first)\n- Texture size cap for tiny models (off by default)\n- Syncshell count of members only reachable through that shell\n- Faster pair loading spread across frames\n\nFixed:\n- Half-loaded players (Customize+ and Heels)\n- Music and sound not returning after unmute\n- Endless retry loop after Penumbra restarts\n- Wine/macOS file reads\n- Server file hash and path validation",
     "RepoUrl": "https://github.com/VierAI/MareSynchronosClient",
@@ -14,13 +14,13 @@
     "Tags": [
       "customization"
     ],
-    "Changelog": "1.15.6.412: based on official PlayerSync 1.15.6.4 (blocklist, pause notes, file-cache check). Sound-only changes update without a full redraw; sitting, dozing and lying friends keep their pose when the emote sound restarts; Texture Cap is four switches (256/512/1024/2048 px); Noises list and eye-icon height tooltip updates; redraw crash safety. Official: https://github.com/universalconquistador/MareSynchronosClient. AI generated code",
-    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
+    "Changelog": "1.15.6.420 (new since 1.15.6.412): Memory budget can show the cheapest people first inside each priority tier, with Apply and Revert and greyed Auto/Manual fields; Texture Cap adds \"Clamp >4k to 4k\" (on by default) and a max size for eye textures; crash protection only blocks a file after it is in two crashes and ignores crashes caused by another plugin; with sound-only redraws skipped, a DJ's next track should now play without a full redraw (not fully tested in game); upload stats show how many files were already on the server; new About tab under Settings > VierAI.\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\nYOU MUST UNINSTALL THE OFFICIAL RELEASE FIRST.",
+    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.420/PlayerSync-VierAI-fied-1.15.6.420.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.420/PlayerSync-VierAI-fied-1.15.6.420.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.420/PlayerSync-VierAI-fied-1.15.6.420.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796358840
+    "LastUpdate": 1796409397
   },
   {
     "Author": "Risa and Contributors",
