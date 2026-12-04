@@ -75,7 +75,7 @@
     "Author": "Infi, Anna",
     "Name": "Chat 2 (VierAI-fied)",
     "InternalName": "ChatTwoVierAIfied",
-    "AssemblyVersion": "1.41.2.11",
+    "AssemblyVersion": "1.41.2.13",
     "Description": "Chat 2 is a complete rewrite of the in-game chat window as a plugin.\nIt supports:\n\n- Unlimited tabs\n- Tabs that always send to a certain channel\n- More flexible filtering\n- RGB channel colouring\n- Completely variable font size\n- Sidebar tabs\n- Unread counts\n- Emotes\n- Screenshot mode (obfuscate names)\n\nChat 2 by Infi, Anna - VierAI-fied\n\nForked from the official Chat 2 (https://github.com/Infiziert90/ChatTwo).\n\nAI generated code: unofficial build, not supported by the original authors. Do not report issues from this build upstream.\n\n\nAdded:\n- Wrapping chat input with undo/redo, a right-click Cut/Copy/Paste/Select All menu, drag and drop and kept drafts\n- Double-click and drag in the input selects whole words\n- Message log jumps to the newest message when you type\n- 500-byte message length bar under the input\n- Spell checker with hover suggestions\n- Up/Down message history (shared with XIM)\n- Single-match Tab completion fills in directly\n- Shout keybind and /chat2keys diagnostics\n- Installer main window button shows the chat\n- Imports the official Chat 2 settings\n\nFixed:\n- Tab completion inserting <at:...> codes\n- More responsive typing (no delayed or dropped keys)\n- Messages could be lost from the queue\n- No database clash with the official Chat 2\n- Lighter keybind and message processing",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/VierAI/ChatTwo",
@@ -92,12 +92,12 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/VierAI/ChatTwo/vierai/vierai/icon.png",
     "Punchline": "Electric Boogaloo - ♪ A whole new chat, a new fantastic chat window ♪ Unofficial VierAI-fied fork (AI generated code).",
-    "Changelog": "1.41.2.11: With the window fade on, messages from people on your friend list always stay at full opacity instead of fading (Keep friends' messages visible, on by default). The fade is still off by default. AI generated code",
+    "Changelog": "1.41.2.13: All VierAI settings now live in their own VierAI tab, which is first and opens by default (Fade, Line background, Friends, and Other). Existing values are unchanged. The fade is still off by default. AI generated code",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.11-vierai/ChatTwo-VierAI-fied-1.41.2.11.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.11-vierai/ChatTwo-VierAI-fied-1.41.2.11.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.11-vierai/ChatTwo-VierAI-fied-1.41.2.11.zip",
-    "LastUpdate": 1796357285
+    "DownloadLinkInstall": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.13-vierai/ChatTwo-VierAI-fied-1.41.2.13.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.13-vierai/ChatTwo-VierAI-fied-1.41.2.13.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/ChatTwo/releases/download/v1.41.2.13-vierai/ChatTwo-VierAI-fied-1.41.2.13.zip",
+    "LastUpdate": 1796405885
   },
   {
     "Author": "KazWolfe",
