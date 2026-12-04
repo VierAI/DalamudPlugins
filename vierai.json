@@ -3,8 +3,8 @@
     "Author": "The PlayerSync Team",
     "Name": "PlayerSync (VierAI-fied)",
     "InternalName": "MareSempiterne",
-    "AssemblyVersion": "1.15.6.302",
-    "TestingAssemblyVersion": "1.15.6.302",
+    "AssemblyVersion": "1.15.6.412",
+    "TestingAssemblyVersion": "1.15.6.412",
     "Punchline": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!! Let others see you as you see yourself. Unofficial VierAI-fied build (AI generated code).",
     "Description": "!!! YOU MUST UNINSTALL THE OFFICIAL PLAYERSYNC FIRST !!!\n\nThis plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.\n\nPlayerSync by the PlayerSync Team - VierAI-fied\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\n\nAdded:\n- Noises window: see and mute who is playing modded sounds\n- Download priority tiers (friends and direct pairs first)\n- Texture size cap for tiny models (off by default)\n- Syncshell count of members only reachable through that shell\n- Faster pair loading spread across frames\n\nFixed:\n- Half-loaded players (Customize+ and Heels)\n- Music and sound not returning after unmute\n- Endless retry loop after Penumbra restarts\n- Wine/macOS file reads\n- Server file hash and path validation",
     "RepoUrl": "https://github.com/VierAI/MareSynchronosClient",
@@ -14,13 +14,13 @@
     "Tags": [
       "customization"
     ],
-    "Changelog": "1.15.6.302 (stable and testing). New since 1.15.6.301. Based on official PlayerSync 1.15.6.3.\n\nNot yet tested in game: the changes since 1.15.6.301 have been built and reviewed so far. Please report problems.\n\nPSync (VierAI) features:\n- All VierAI settings are now on one VierAI page in Settings (tabs: Noises, Animations, Downloads, Pairs & Files, Texture Cap, Memory, Diagnostics). Each tab says where its settings used to be; saved settings carry over.\n\nForked from the official PlayerSync (https://github.com/universalconquistador/MareSynchronosClient). AI generated code: unofficial build, not supported by the original authors.\nYOU MUST UNINSTALL THE OFFICIAL RELEASE FIRST.",
-    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.302/PlayerSync-VierAI-fied-1.15.6.302.zip",
+    "Changelog": "1.15.6.412: based on official PlayerSync 1.15.6.4 (blocklist, pause notes, file-cache check). Sound-only changes update without a full redraw; sitting, dozing and lying friends keep their pose when the emote sound restarts; Texture Cap is four switches (256/512/1024/2048 px); Noises list and eye-icon height tooltip updates; redraw crash safety. Official: https://github.com/universalconquistador/MareSynchronosClient. AI generated code",
+    "DownloadLinkInstall": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/MareSynchronosClient/releases/download/v1.15.6.412/PlayerSync-VierAI-fied-1.15.6.412.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795924678
+    "LastUpdate": 1796358840
   },
   {
     "Author": "Risa and Contributors",
