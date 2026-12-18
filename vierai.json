@@ -253,7 +253,7 @@
     "Author": "VierAI",
     "Name": "Advanced Party Finder",
     "InternalName": "AdvancedPartyFinder",
-    "AssemblyVersion": "0.4.0.0",
+    "AssemblyVersion": "0.4.1.0",
     "Punchline": "Search, deduplicate, tag, and Lifestream-travel to Party Finder venues.",
     "Description": "Reads Party Finder venue listings across pages, decodes FFXIV boxed/stylized glyphs into searchable text, consolidates duplicate ads from multiple shouters by address/URL/name, tags venue attributes (18+/21+, NSFW/SFW, Gamba, DJ, RP, venue type, etc.), and integrates one-click Lifestream travel.",
     "ApplicableVersion": "any",
@@ -271,10 +271,10 @@
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/VierAI/AdvancedPartyFinder/vierai/images/icon.png",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.0-vierai/AdvancedPartyFinder-0.4.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.0-vierai/AdvancedPartyFinder-0.4.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.0-vierai/AdvancedPartyFinder-0.4.0.0.zip",
-    "LastUpdate": 1797595622
+    "DownloadLinkInstall": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.1-vierai/AdvancedPartyFinder-0.4.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.1-vierai/AdvancedPartyFinder-0.4.1.0.zip",
+    "DownloadLinkTesting": "https://github.com/VierAI/AdvancedPartyFinder/releases/download/v0.4.1-vierai/AdvancedPartyFinder-0.4.1.0.zip",
+    "LastUpdate": 1797600701
   },
   {
     "Author": "Ottermandias, VierAI (fork)",
